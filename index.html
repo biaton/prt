@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History and Evolution of the Philippine Constitution</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital,wght@0,600;1,400&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* =========================================
+           MAIN BACKGROUND
+           ========================================= */
+        body {
+            background-color: #1a100a; 
+            background-image: url('BG.png'); /* Yung local image mo sa PRT folder */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .reveal { font-family: 'Cormorant Garamond', serif; }
+
+        .slide-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            position: relative;
+        }
+
+        .slide-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            width: 100%;
+            position: relative;
+            font-size: 1.8em;
+        }
+
+        .reveal h1, .reveal h2, .reveal h3 { 
+            font-family: 'Cinzel', serif; 
+            text-transform: uppercase; 
+            color: #ffffff; 
+            text-shadow: 3px 3px 8px rgba(0,0,0,0.9); 
+            font-weight: 700;
+            margin: 0;
+            text-align: center;
+        }
+        
+        .reveal h1 { font-size: 1.6em; }
+        .reveal h2 { font-size: 1.5em; }
+
+        .content-box {
+            background-color: #e6dac3; 
+            border-radius: 20px;
+            padding: 40px 60px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+            max-width: 950px;
+            width: 100%;
+            position: relative;
+        }
+
+        .content-box p, .content-box li { 
+            font-size: 30px; 
+            text-align: left; 
+            line-height: 1.5; 
+            font-weight: 600; 
+            color: #2b1b11; 
+            margin-bottom: 15px; 
+        }
+
+        .highlight { color: #8b0000; font-family: 'Playfair Display', serif; font-style: italic; }
+
+        /* =========================================
+           CUSTOM IMAGE PLACEHOLDERS
+           ========================================= */
+        .corner-img {
+            position: absolute;
+            width: 300px; 
+            height: auto;
+            z-index: 10;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.5)); 
+        }
+        .corner-tl { top: -25px; left: -25px; }
+        .corner-tr { top: -150px; right: -100px;} 
+        .corner-bl { bottom: -80px; left: -100px; transform: rotate(180deg); }
+        .corner-br { bottom: -25px; right: -25px; transform: rotate(180deg); }
+
+        .decor-img {
+            position: absolute;
+            z-index: 15;
+            filter: drop-shadow(3px 3px 6px rgba(0,0,0,0.6));
+        }
+        .img-top-header-title{
+            position: absolute;
+            width: 1000px; 
+            margin-top: 250px;
+        }
+        .img-top-header {
+            position: relative;
+            width: 80px; 
+            margin-bottom: 15px;
+        }
+        .img-bottom-right {
+            position: absolute;
+            width: 210px; 
+            bottom: -45px;
+            right: -85px;
+        }
+
+        #fsBtn {
+            position: fixed; bottom: 20px; left: 20px; z-index: 9999;
+            background-color: #3e2723; color: #eaddc5; border: 2px solid #2b1b11;
+            padding: 10px 18px; font-size: 16px; cursor: pointer; border-radius: 5px;
+            font-family: 'Playfair Display', serif; box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        /* Blurry Game CSS */
+        .blurry-pic { 
+            width: 260px; height: 330px; object-fit: cover; 
+            border: 8px solid #fdfbf7; border-bottom: 35px solid #fdfbf7; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            filter: blur(5px) sepia(100%);
+            transition: filter 2s ease-in-out; margin: 0 auto; display: block;
+        }
+        .clear-pic { filter: blur(0px) sepia(20%); } 
+        .timer-display { font-size: 60px; color: #8b0000; font-family: 'Cinzel', serif; font-weight: bold; margin: 10px 0; text-align: center; }
+        .answer-text { display: none; margin-top: 30px; font-size: 24px; font-family: 'Playfair Display', serif; font-weight: bold; text-align: center; color: #2b1b11;}
+        .start-btn { 
+            padding: 10px 20px; font-size: 18px; background-color: #5c3a21; color: #eaddc5; 
+            border: none; border-radius: 5px; cursor: pointer; font-family: 'Cinzel', serif;
+            margin: 20px auto; display: block;
+        }
+
+        /* =========================================
+           MODAL & BUTTON CSS
+           ========================================= */
+        .view-img-btn {
+            background-color: #8b0000;
+            color: #eaddc5;
+            border: 2px solid #2b1b11;
+            padding: 12px 25px;
+            font-size: 22px;
+            font-family: 'Cinzel', serif;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 20px;
+            box-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        .view-img-btn:hover { background-color: #5c3a21; transform: scale(1.05); }
+
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 10000; 
+            padding-top: 50px; 
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            background-color: rgba(0,0,0,0.85); 
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .modal-content {
+            max-width: 80%;
+            max-height: 80vh;
+            border: 10px solid #fdfbf7;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            border-radius: 5px;
+            animation: zoomIn 0.4s;
+        }
+        @keyframes zoomIn {
+            from {transform:scale(0.8); opacity:0;}
+            to {transform:scale(1); opacity:1;}
+        }
+        .close-btn {
+            position: absolute;
+            top: 30px;
+            right: 50px;
+            color: #f1f1f1;
+            font-size: 60px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .close-btn:hover, .close-btn:focus { color: #8b0000; }
+    </style>
+</head>
+<body>
+
+    <button id="fsBtn" onclick="toggleFullScreen()">Full Screen (F)</button>
+
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Title Slide -->
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon3.png" class="img-top-header-title" alt="Top Header Icon">
+                        <h1 style="margin-top: 160px; font-size: 1.8em;">History and Evolution of the <br>Philippine Constitution</h1>
+                    </div>
+                     <div class="content-box" style="padding: 20px; max-width: 600px;">
+                        <p style="text-align: center; font-style: italic; margin: 0;">"The fundamental law of the country."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Game Instructions -->
+            <section data-transition="zoom">
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <h2>Games: Sino ang nasa Larawan?</h2>
+                    </div>
+                    <div class="content-box">
+                        <p style="text-align: center;">Mayroon lamang kayong 10 segundo para hulaan ang bawat larawan bago ito luminaw.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Game Slides (Naka Zoom In Transition) -->
+            <section data-transition="zoom">
+                <div class="slide-wrapper">
+                    <div class="slide-header"><h2>Mystery Image 1</h2></div>
+                    <div class="content-box">
+                        <div id="timer1" class="timer-display">10</div>
+                        <img id="img1" class="blurry-pic" src="https://thebulacan.com/wp-content/uploads/2024/01/Barasoain-Church.jpg">
+                        <div id="ans1" class="answer-text">Barasoain Church <br><span style="font-size:16px; color:#555;">Dito nilagdaan ang Malolos Constitution</span></div>
+                        <button id="btn1" class="start-btn" onclick="runGame(1, 'img1', 'ans1')">Start Timer</button>
+                    </div>
+                </div>
+            </section>
+
+            <section data-transition="zoom">
+                <div class="slide-wrapper">
+                    <div class="slide-header"><h2>Mystery Image 2</h2></div>
+                    <div class="content-box">
+                        <div id="timer2" class="timer-display">10</div>
+                        <img id="img2" class="blurry-pic" src="https://www.mlqu.ph/wp-content/uploads/2021/06/manuel-l-quezon-2.jpg">
+                        <div id="ans2" class="answer-text">Manuel L. Quezon <br><span style="font-size:16px; color:#555;">Pangulo ng Commonwealth Era</span></div>
+                        <button id="btn2" class="start-btn" onclick="runGame(2, 'img2', 'ans2')">Start Timer</button>
+                    </div>
+                </div>
+            </section>
+
+            <section data-transition="zoom">
+                <div class="slide-wrapper">
+                    <div class="slide-header"><h2>Mystery Image 3</h2></div>
+                    <div class="content-box">
+                        <div id="timer3" class="timer-display">10</div>
+                        <img id="img3" class="blurry-pic" src="https://th.bing.com/th/id/R.54775cffd007722440348541a3efd7df?rik=TiVLbbfOaStQag&riu=http%3a%2f%2fbp1.blogger.com%2f_a7p14JSinHk%2fSB8ccrEq-xI%2fAAAAAAAAAAg%2frp_LQaxFyss%2fw1200-h630-p-k-no-nu%2fjose-p-laurel-1.jpg&ehk=534KqgW6ky3cG7IIfkaoBGQJJCBriX%2foh%2fytsbcZh4Y%3d&risl=&pid=ImgRaw&r=0">
+                        <div id="ans3" class="answer-text">Jose P. Laurel <br><span style="font-size:16px; color:#555;">Pangulo noong Japanese Occupation</span></div>
+                        <button id="btn3" class="start-btn" onclick="runGame(3, 'img3', 'ans3')">Start Timer</button>
+                    </div>
+                </div>
+            </section>
+
+            <section data-transition="zoom">
+                <div class="slide-wrapper">
+                    <div class="slide-header"><h2>Mystery Image 4</h2></div>
+                    <div class="content-box">
+                        <div id="timer4" class="timer-display">10</div>
+                        <img id="img4" class="blurry-pic" src="https://media.gettyimages.com/id/72432215/photo/manila-philippines-portrait-of-philippine-president-corazon-aquino.jpg?s=612x612&w=gi&k=20&c=f2dGNB78ubPfyHjjX0c-kG1gC2CYRDwkFSgPjcuEz5A=">
+                        <div id="ans4" class="answer-text">Corazon C. Aquino <br><span style="font-size:16px; color:#555;">Ina ng 1987 Constitution</span></div>
+                        <button id="btn4" class="start-btn" onclick="runGame(4, 'img4', 'ans4')">Start Timer</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Slides (Naka default Fade Transition) -->
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>What is a Constitution?</h2>
+                    </div>
+                    <div class="content-box">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+                        
+                        <ul>
+                            <li>The fundamental and supreme law of the land.</li>
+                            <li>Establishes the structure, procedures, powers, and duties of government institutions.</li>
+                            <li>Sets out fundamental rights, directive principles, and the duties of citizens.</li>
+                            <li>In the Philippines, it reflects the nation's historical struggles and democratic aspirations across different eras.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Malolos Constitution <span class="highlight" style="color: #ffcccc;">(1898)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+                        
+                        <p><b>Context:</b> Drafted during the Philippine Revolution against Spain at Barasoain Church.</p>
+                        <p><b>Significance:</b> The first republican constitution in Asia.</p>
+                        <p><b>Key Features:</b> Established a democratic, republican nation. Asserted sovereignty and independence from foreign rule. Mandated the separation of church and state.</p>
+                        
+                        <!-- Pindutan para sa Image -->
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/e/e0/Malolos_Congress.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Commonwealth Constitution <span class="highlight" style="color: #ffcccc;">(1935)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book2.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p><strong>Context:</strong> Drafted in preparation for self-governance and eventual independence from the United States (Tydings-McDuffie Act).</p>
+                        <p><strong>Approval:</strong> Approved by US President Franklin D. Roosevelt.</p>
+                        <p><strong>Key Features:</strong> Established a bicameral legislature (Congress). Created a strong executive branch. Served as the constitution for both the Commonwealth and the Third Republic.</p>
+
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/6/67/Roosevelt_signs_constitution_of_Philippines.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Japanese Occupation <span class="highlight" style="color: #ffcccc;">(1943)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p><strong>Context:</strong> Promulgated during the Second World War under Japanese control (Second Philippine Republic).</p>
+                        <p><strong>Drafters:</strong> Preparatory Commission for Philippine Independence (PCPI).</p>
+                        <p><strong>Key Features:</strong> Often recognized historically as a "puppet government" constitution. Concentrated power in the Executive to facilitate wartime administration. Invalidated after the liberation of the Philippines in 1945.</p>
+
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/a/af/Inauguration_of_the_Second_Philippine_Republic.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Martial Law Era <span class="highlight" style="color: #ffcccc;">(1973)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p><strong>Context:</strong> Promulgated during the administration of President Ferdinand E. Marcos.</p>
+                        <p><strong>Key Features:</strong> Shifted the government to a parliamentary system (Batasang Pambansa). In practice, it consolidated authoritarian power in the presidency. Granted the President extensive legislative and emergency powers.</p>
+
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/d/de/President_Ferdinand_Marcos_at_the_Oval_Office.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Freedom Constitution <span class="highlight" style="color: #ffcccc;">(1986)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p><strong>Context:</strong> A transitional document following the 1986 EDSA People Power Revolution.</p>
+                        <p><strong>Promulgation:</strong> Issued by President Corazon C. Aquino via Proclamation No. 3.</p>
+                        <p><strong>Purpose:</strong> To dismantle the authoritarian apparatus of the previous regime. To reorganize the government while a new, democratic constitution was being drafted by a constitutional commission.</p>
+
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/8/87/Edsa.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>The Present Constitution <span class="highlight" style="color: #ffcccc;">(1987)</span></h2>
+                    </div>
+                    <div class="content-box" style="text-align: center;">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p><strong>Context:</strong> Drafted by a Constitutional Commission and ratified by a nationwide plebiscite.</p>
+                        <p><strong>Key Features:</strong> Restored the presidential system and a bicameral Congress (Senate and House of Representatives). Extensive Bill of Rights and strong emphasis on human rights and social justice. Built-in safeguards to prevent the return of a dictatorship.</p>
+
+                        <button class="view-img-btn" onclick="openModal('https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Philippine_Constitution_1987.jpg/800px-Philippine_Constitution_1987.jpg')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon1.png" class="img-top-header" alt="Top Header Icon">
+                        <h2>Summary and Reflection</h2>
+                    </div>
+                    <div class="content-box">
+                        <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
+                        <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
+                        <img src="book2.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
+
+                        <p>The Philippine Constitution is not just a legal document; it is a historical record of the nation's struggles.</p>
+                        <p>From the revolutionary spirit of 1899 to the democratic safeguards of 1987, the evolution reflects:</p>
+                        <ul>
+                            <li>The ongoing pursuit of self-determination.</li>
+                            <li>The resilience of democratic values.</li>
+                            <li>The continuous effort to build a just and humane society.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BAGONG THANK YOU SLIDE -->
+            <section>
+                <div class="slide-wrapper">
+                    <div class="slide-header">
+                        <img src="icon3.png" class="img-top-header-title" alt="Top Header Icon">
+                        <h1 style="margin-top: 160px; font-size: 2.2em;">Maraming Salamat!</h1>
+                    </div>
+                    <div class="content-box" style="padding: 20px; max-width: 600px;">
+                        <p style="text-align: center; font-style: italic; margin: 0;">"Ang kasaysayan ng ating konstitusyon ay kasaysayan ng ating bayan."</p>  
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- ANG MODAL CONTAINER PARA SA IMAGES -->
+    <div id="imageModal" class="modal">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImgSrc">
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+    <script>
+        // Pinalitan natin ang transition sa 'fade' para sa main content slides
+        Reveal.initialize({ controls: true, progress: true, center: true, hash: true, transition: 'fade' });
+
+        const fsBtn = document.getElementById('fsBtn');
+        function toggleFullScreen() {
+            if (!document.fullscreenElement) { document.documentElement.requestFullscreen(); } 
+            else { if (document.exitFullscreen) { document.exitFullscreen(); } }
+        }
+        document.addEventListener('fullscreenchange', () => { fsBtn.style.display = document.fullscreenElement ? 'none' : 'block'; });
+        document.addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 'f') { toggleFullScreen(); } });
+
+        // BLURRY GAME LOGIC
+        function runGame(num, imgId, ansId) {
+            let btn = document.getElementById('btn' + num);
+            let disp = document.getElementById('timer' + num);
+            let img = document.getElementById(imgId);
+            let ans = document.getElementById(ansId);
+            let time = 10;
+            btn.style.display = "none";
+            let interval = setInterval(() => {
+                time--; disp.innerText = time;
+                if (time <= 0) {
+                    clearInterval(interval); disp.innerText = "TIME'S UP!";
+                    img.classList.add('clear-pic'); ans.style.display = 'block';
+                }
+            }, 1000);
+        }
+
+        // MODAL LOGIC (PAGPAPALABAS NG LARAWAN)
+        let modal = document.getElementById("imageModal");
+        let modalImg = document.getElementById("modalImgSrc");
+
+        function openModal(imageSource) {
+            modal.style.display = "flex";
+            modalImg.src = imageSource;
+        }
+
+        function closeModal() {
+            modal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
