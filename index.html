@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>History and Evolution of the Philippine Constitution</title>
+    <title>Kasaysayan at Ebolusyon ng Saligang Batas ng Pilipinas</title>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital,wght@0,600;1,400&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
@@ -16,7 +16,7 @@
            ========================================= */
         body {
             background-color: #1a100a; 
-            background-image: url('BG.png'); /* Yung local image mo sa PRT folder */
+            background-image: url('BG.png'); 
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -31,6 +31,15 @@
             justify-content: center;
             height: 100%;
             position: relative;
+        }
+        .title-header{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 350px;
+            width: 100%;
+            position: relative;
+            font-size: 1em;
         }
 
         .slide-header {
@@ -66,16 +75,26 @@
             position: relative;
         }
 
+        /* IBINABA ANG FONT-WEIGHT PARA UMANGAT ANG BOLD LATER */
         .content-box p, .content-box li { 
             font-size: 30px; 
             text-align: left; 
             line-height: 1.5; 
-            font-weight: 600; 
+            font-weight: 500; 
             color: #2b1b11; 
             margin-bottom: 15px; 
         }
 
-        .highlight { color: #8b0000; font-family: 'Playfair Display', serif; font-style: italic; }
+        /* BAGONG DAGDAG: HIGHLIGHT PARA SA KONTEKSTO, LAYUNIN, ETC. */
+        .content-box strong {
+            color: #8b0000; 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1em;
+            font-style: italic;
+            font-weight: 700;
+        }
+
+        .highlight { color: #8b0000; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 700;}
 
         /* =========================================
            CUSTOM IMAGE PLACEHOLDERS
@@ -139,7 +158,7 @@
         }
 
         /* =========================================
-           MODAL & BUTTON CSS
+           MODAL & BUTTON CSS 
            ========================================= */
         .view-img-btn {
             background-color: #8b0000;
@@ -161,7 +180,7 @@
             display: none; 
             position: fixed; 
             z-index: 10000; 
-            padding-top: 50px; 
+            padding-top: 30px; 
             left: 0;
             top: 0;
             width: 100%; 
@@ -172,21 +191,37 @@
             flex-direction: column;
         }
         .modal-content {
-            max-width: 80%;
-            max-height: 80vh;
+            max-width: 70%;
+            max-height: 65vh;
             border: 10px solid #fdfbf7;
             box-shadow: 0 10px 30px rgba(0,0,0,0.8);
             border-radius: 5px;
             animation: zoomIn 0.4s;
         }
+        
+        .modal-desc {
+            color: #eaddc5;
+            font-size: 26px;
+            font-family: 'Cormorant Garamond', serif;
+            margin-top: 20px;
+            text-align: center;
+            max-width: 70%;
+            background-color: rgba(43, 27, 17, 0.9);
+            padding: 15px 30px;
+            border-radius: 10px;
+            border: 1px solid #8b6b4a;
+            animation: zoomIn 0.4s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
         @keyframes zoomIn {
             from {transform:scale(0.8); opacity:0;}
             to {transform:scale(1); opacity:1;}
         }
         .close-btn {
             position: absolute;
-            top: 30px;
-            right: 50px;
+            top: 20px;
+            right: 40px;
             color: #f1f1f1;
             font-size: 60px;
             font-weight: bold;
@@ -208,10 +243,10 @@
                 <div class="slide-wrapper">
                     <div class="slide-header">
                         <img src="icon3.png" class="img-top-header-title" alt="Top Header Icon">
-                        <h1 style="margin-top: 160px; font-size: 1.8em;">History and Evolution of the <br>Philippine Constitution</h1>
+                        <h1 style="margin-top: 160px; font-size: 1.8em;">History and Evolution of <br>the Philippine Constitution</h1>
                     </div>
                      <div class="content-box" style="padding: 20px; max-width: 600px;">
-                        <p style="text-align: center; font-style: italic; margin: 0;">"The fundamental law of the country."</p>
+                        <p style="text-align: center; font-style: italic; margin: 0;">"Ang pinakapangunahing batas ng bansa."</p>
                     </div>
                 </div>
             </section>
@@ -220,7 +255,7 @@
             <section data-transition="zoom">
                 <div class="slide-wrapper">
                     <div class="slide-header">
-                        <h2>Games: Sino ang nasa Larawan?</h2>
+                        <h2>Laro: Sino o Ano ang nasa Larawan?</h2>
                     </div>
                     <div class="content-box">
                         <p style="text-align: center;">Mayroon lamang kayong 10 segundo para hulaan ang bawat larawan bago ito luminaw.</p>
@@ -228,56 +263,56 @@
                 </div>
             </section>
 
-            <!-- Game Slides (Naka Zoom In Transition) -->
+            <!-- Game Slides -->
             <section data-transition="zoom">
                 <div class="slide-wrapper">
-                    <div class="slide-header"><h2>Mystery Image 1</h2></div>
+                    <div class="slide-header"><h2>Imahe 1</h2></div>
                     <div class="content-box">
                         <div id="timer1" class="timer-display">10</div>
                         <img id="img1" class="blurry-pic" src="https://thebulacan.com/wp-content/uploads/2024/01/Barasoain-Church.jpg">
-                        <div id="ans1" class="answer-text">Barasoain Church <br><span style="font-size:16px; color:#555;">Dito nilagdaan ang Malolos Constitution</span></div>
-                        <button id="btn1" class="start-btn" onclick="runGame(1, 'img1', 'ans1')">Start Timer</button>
+                        <div id="ans1" class="answer-text">Simbahan ng Barasoain <br><span style="font-size:16px; color:#555;">Dito nilagdaan ang Saligang Batas ng Malolos</span></div>
+                        <button id="btn1" class="start-btn" onclick="runGame(1, 'img1', 'ans1')">Simulan</button>
                     </div>
                 </div>
             </section>
 
             <section data-transition="zoom">
                 <div class="slide-wrapper">
-                    <div class="slide-header"><h2>Mystery Image 2</h2></div>
+                    <div class="slide-header"><h2>Imahe 2</h2></div>
                     <div class="content-box">
                         <div id="timer2" class="timer-display">10</div>
                         <img id="img2" class="blurry-pic" src="https://www.mlqu.ph/wp-content/uploads/2021/06/manuel-l-quezon-2.jpg">
-                        <div id="ans2" class="answer-text">Manuel L. Quezon <br><span style="font-size:16px; color:#555;">Pangulo ng Commonwealth Era</span></div>
-                        <button id="btn2" class="start-btn" onclick="runGame(2, 'img2', 'ans2')">Start Timer</button>
+                        <div id="ans2" class="answer-text">Manuel L. Quezon <br><span style="font-size:16px; color:#555;">Pangulo ng Panahon ng Commonwealth</span></div>
+                        <button id="btn2" class="start-btn" onclick="runGame(2, 'img2', 'ans2')">Simulan</button>
                     </div>
                 </div>
             </section>
 
             <section data-transition="zoom">
                 <div class="slide-wrapper">
-                    <div class="slide-header"><h2>Mystery Image 3</h2></div>
+                    <div class="slide-header"><h2>Imahe 3</h2></div>
                     <div class="content-box">
                         <div id="timer3" class="timer-display">10</div>
                         <img id="img3" class="blurry-pic" src="https://th.bing.com/th/id/R.54775cffd007722440348541a3efd7df?rik=TiVLbbfOaStQag&riu=http%3a%2f%2fbp1.blogger.com%2f_a7p14JSinHk%2fSB8ccrEq-xI%2fAAAAAAAAAAg%2frp_LQaxFyss%2fw1200-h630-p-k-no-nu%2fjose-p-laurel-1.jpg&ehk=534KqgW6ky3cG7IIfkaoBGQJJCBriX%2foh%2fytsbcZh4Y%3d&risl=&pid=ImgRaw&r=0">
-                        <div id="ans3" class="answer-text">Jose P. Laurel <br><span style="font-size:16px; color:#555;">Pangulo noong Japanese Occupation</span></div>
-                        <button id="btn3" class="start-btn" onclick="runGame(3, 'img3', 'ans3')">Start Timer</button>
+                        <div id="ans3" class="answer-text">Jose P. Laurel <br><span style="font-size:16px; color:#555;">Pangulo noong Pananakop ng mga Hapones</span></div>
+                        <button id="btn3" class="start-btn" onclick="runGame(3, 'img3', 'ans3')">Simulan</button>
                     </div>
                 </div>
             </section>
 
             <section data-transition="zoom">
                 <div class="slide-wrapper">
-                    <div class="slide-header"><h2>Mystery Image 4</h2></div>
+                    <div class="slide-header"><h2>Imahe 4</h2></div>
                     <div class="content-box">
                         <div id="timer4" class="timer-display">10</div>
                         <img id="img4" class="blurry-pic" src="https://media.gettyimages.com/id/72432215/photo/manila-philippines-portrait-of-philippine-president-corazon-aquino.jpg?s=612x612&w=gi&k=20&c=f2dGNB78ubPfyHjjX0c-kG1gC2CYRDwkFSgPjcuEz5A=">
-                        <div id="ans4" class="answer-text">Corazon C. Aquino <br><span style="font-size:16px; color:#555;">Ina ng 1987 Constitution</span></div>
-                        <button id="btn4" class="start-btn" onclick="runGame(4, 'img4', 'ans4')">Start Timer</button>
+                        <div id="ans4" class="answer-text">Corazon C. Aquino <br><span style="font-size:16px; color:#555;">Ina ng 1987 Konstitusyon</span></div>
+                        <button id="btn4" class="start-btn" onclick="runGame(4, 'img4', 'ans4')">Simulan</button>
                     </div>
                 </div>
             </section>
 
-            <!-- Content Slides (Naka default Fade Transition) -->
+            <!-- Content Slides Tagalog Translated -->
             <section>
                 <div class="slide-wrapper">
                     <div class="slide-header">
@@ -287,14 +322,13 @@
                     <div class="content-box">
                         <img src="icon2.png" class="corner-img corner-tr" alt="Corner">
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
-                        
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
                         
                         <ul>
-                            <li>The fundamental and supreme law of the land.</li>
-                            <li>Establishes the structure, procedures, powers, and duties of government institutions.</li>
-                            <li>Sets out fundamental rights, directive principles, and the duties of citizens.</li>
-                            <li>In the Philippines, it reflects the nation's historical struggles and democratic aspirations across different eras.</li>
+                            <li>Ang pinakapangunahin at pinakamataas na batas ng bansa.</li>
+                            <li>Nagtatatag ng estruktura, mga proseso, kapangyarihan, at tungkulin ng mga institusyon ng gobyerno.</li>
+                            <li>Nagtatakda ng mga pangunahing karapatan, mga prinsipyong gabay, at mga tungkulin ng mga mamamayan.</li>
+                            <li>Sa Pilipinas, sinasalamin nito ang kasaysayan ng pakikibaka ng bansa at mga demokratikong adhikain sa iba't ibang panahon.</li>
                         </ul>
                     </div>
                 </div>
@@ -311,13 +345,13 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
                         
-                        <p><b>Context:</b> Drafted during the Philippine Revolution against Spain at Barasoain Church.</p>
-                        <p><b>Significance:</b> The first republican constitution in Asia.</p>
-                        <p><b>Key Features:</b> Established a democratic, republican nation. Asserted sovereignty and independence from foreign rule. Mandated the separation of church and state.</p>
+                        <p><strong>Konteksto:</strong> Binalangkas noong panahon ng Rebolusyong Pilipino laban sa Espanya sa Simbahan ng Barasoain.</p>
+                        <p><strong>Kahalagahan:</strong> Ang unang republikanong saligang batas sa Asya.</p>
+                        <p><strong>Mga Pangunahing Katangian:</strong> Nagtatag ng isang demokratiko at republikanong bansa. Iginigiit ang soberanya at kalayaan mula sa dayuhang pananakop. Iniutos ang paghihiwalay ng simbahan at estado.</p>
                         
-                        <!-- Pindutan para sa Image -->
-                        <button class="view-img-btn" onclick="openModal('1.png')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <!-- Pindutan para sa Image at Description -->
+                        <button class="view-img-btn" onclick="openModal('1.png', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -334,12 +368,12 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book2.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p><strong>Context:</strong> Drafted in preparation for self-governance and eventual independence from the United States (Tydings-McDuffie Act).</p>
-                        <p><strong>Approval:</strong> Approved by US President Franklin D. Roosevelt.</p>
-                        <p><strong>Key Features:</strong> Established a bicameral legislature (Congress). Created a strong executive branch. Served as the constitution for both the Commonwealth and the Third Republic.</p>
+                        <p><strong>Konteksto:</strong> Binalangkas bilang paghahanda sa sariling pamamahala at tuluyang kasarinlan mula sa Estados Unidos (Tydings-McDuffie Act).</p>
+                        <p><strong>Pag-apruba:</strong> Inaprubahan ni US President Franklin D. Roosevelt.</p>
+                        <p><strong>Mga Pangunahing Katangian:</strong> Nagtatag ng bikameral na lehislatura (Kongreso). Lumikha ng isang malakas na sangay ng ehekutibo. Nagsilbing saligang batas para sa Commonwealth at sa Ikatlong Republika.</p>
 
-                        <button class="view-img-btn" onclick="openModal('2.jpg')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <button class="view-img-btn" onclick="openModal('2.jpg', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -356,12 +390,12 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p><strong>Context:</strong> Promulgated during the Second World War under Japanese control (Second Philippine Republic).</p>
-                        <p><strong>Drafters:</strong> Preparatory Commission for Philippine Independence (PCPI).</p>
-                        <p><strong>Key Features:</strong> Often recognized historically as a "puppet government" constitution. Concentrated power in the Executive to facilitate wartime administration. Invalidated after the liberation of the Philippines in 1945.</p>
+                        <p><strong>Konteksto:</strong> Ipinatupad noong Ikalawang Digmaang Pandaigdig sa ilalim ng kontrol ng mga Hapones (Ikalawang Republika ng Pilipinas).</p>
+                        <p><strong>Mga Bumalangkas:</strong> Preparatory Commission for Philippine Independence (PCPI).</p>
+                        <p><strong>Mga Pangunahing Katangian:</strong> Madalas kilalanin sa kasaysayan bilang saligang batas ng isang 'puppet government'. Itinuon ang kapangyarihan sa Ehekutibo upang mapadali ang pamamahala sa panahon ng digmaan. Pinawalang-bisa matapos ang paglaya ng Pilipinas noong 1945.</p>
 
-                        <button class="view-img-btn" onclick="openModal('3.jpg')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <button class="view-img-btn" onclick="openModal('3.jpg', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -378,11 +412,11 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p><strong>Context:</strong> Promulgated during the administration of President Ferdinand E. Marcos.</p>
-                        <p><strong>Key Features:</strong> Shifted the government to a parliamentary system (Batasang Pambansa). In practice, it consolidated authoritarian power in the presidency. Granted the President extensive legislative and emergency powers.</p>
+                        <p><strong>Konteksto:</strong> Ipinatupad sa ilalim ng administrasyon ni Pangulong Ferdinand E. Marcos.</p>
+                        <p><strong>Mga Pangunahing Katangian:</strong> Inilipat ang gobyerno sa isang sistemang parliamentaryo (Batasang Pambansa). Sa praktika, pinatibay nito ang awtoritaryan na kapangyarihan sa pagkapangulo. Binigyan ang Pangulo ng malawak na kapangyarihang lehislatibo at pang-emerhensiya.</p>
 
-                        <button class="view-img-btn" onclick="openModal('4.jpg')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <button class="view-img-btn" onclick="openModal('4.jpg', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -399,12 +433,12 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p><strong>Context:</strong> A transitional document following the 1986 EDSA People Power Revolution.</p>
-                        <p><strong>Promulgation:</strong> Issued by President Corazon C. Aquino via Proclamation No. 3.</p>
-                        <p><strong>Purpose:</strong> To dismantle the authoritarian apparatus of the previous regime. To reorganize the government while a new, democratic constitution was being drafted by a constitutional commission.</p>
+                        <p><strong>Konteksto:</strong> Isang pansamantalang dokumento matapos ang 1986 EDSA People Power Revolution.</p>
+                        <p><strong>Pagpapatibay:</strong> Inilabas ni Pangulong Corazon C. Aquino sa pamamagitan ng Proclamation No. 3.</p>
+                        <p><strong>Layunin:</strong> Buwagin ang awtoritaryang makinarya ng nakaraang rehimen. Muling ayusin ang gobyerno habang binabalangkas ang bagong demokratikong saligang batas ng isang komisyong konstitusyonal.</p>
 
-                        <button class="view-img-btn" onclick="openModal('5.jpg')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <button class="view-img-btn" onclick="openModal('5.jpg', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -421,11 +455,11 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book1.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p><strong>Context:</strong> Drafted by a Constitutional Commission and ratified by a nationwide plebiscite.</p>
-                        <p><strong>Key Features:</strong> Restored the presidential system and a bicameral Congress (Senate and House of Representatives). Extensive Bill of Rights and strong emphasis on human rights and social justice. Built-in safeguards to prevent the return of a dictatorship.</p>
+                        <p><strong>Konteksto:</strong> Binalangkas ng isang Komisyong Konstitusyonal at niratipikahan sa pamamagitan ng isang pambansang plebisito.</p>
+                        <p><strong>Mga Pangunahing Katangian:</strong> Ibinalik ang sistemang presidensyal at ang bikameral na Kongreso (Senado at Kapulungan ng mga Kinatawan). Malawak na Katipunan ng mga Karapatan (Bill of Rights) at matinding pagpapahalaga sa karapatang pantao at katarungang panlipunan. May mga nakapaloob na proteksyon upang pigilan ang pagbabalik ng diktadurya.</p>
 
-                        <button class="view-img-btn" onclick="openModal('6.jpg')">
-                            <i class="fa-solid fa-camera-retro"></i> Larawan
+                        <button class="view-img-btn" onclick="openModal('6.jpg', 'ILAGAY ANG DESKRIPSYON DITO')">
+                            <i class="fa-solid fa-camera-retro"></i> Tignan ang Larawan
                         </button>
                     </div>
                 </div>
@@ -442,18 +476,17 @@
                         <img src="icon2.png" class="corner-img corner-bl" alt="Corner">
                         <img src="book2.png" class="decor-img img-bottom-right" alt="Bottom Right Decor">
 
-                        <p>The Philippine Constitution is not just a legal document; it is a historical record of the nation's struggles.</p>
-                        <p>From the revolutionary spirit of 1899 to the democratic safeguards of 1987, the evolution reflects:</p>
+                        <p>Ang Saligang Batas ng Pilipinas ay hindi lamang isang legal na dokumento; ito ay isang makasaysayang talaan ng mga pakikibaka ng bansa.</p>
+                        <p>Mula sa rebolusyonaryong diwa ng 1899 hanggang sa mga demokratikong proteksyon ng 1987, ipinapakita ng ebolusyon nito ang:</p>
                         <ul>
-                            <li>The ongoing pursuit of self-determination.</li>
-                            <li>The resilience of democratic values.</li>
-                            <li>The continuous effort to build a just and humane society.</li>
+                            <li>Patuloy na paghahanap ng sariling pagpapasya.</li>
+                            <li>Katatagan ng mga demokratikong pagpapahalaga.</li>
+                            <li>Walang-tigil na pagsisikap na bumuo ng isang makatarungan at makataong lipunan.</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <!-- BAGONG THANK YOU SLIDE -->
             <section>
                 <div class="slide-wrapper">
                     <div class="slide-header">
@@ -469,15 +502,15 @@
         </div>
     </div>
 
-    <!-- ANG MODAL CONTAINER PARA SA IMAGES -->
+    <!-- MODAL CONTAINER -->
     <div id="imageModal" class="modal">
         <span class="close-btn" onclick="closeModal()">&times;</span>
         <img class="modal-content" id="modalImgSrc">
+        <div id="modalDescription" class="modal-desc"></div>
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
     <script>
-        // Pinalitan natin ang transition sa 'fade' para sa main content slides
         Reveal.initialize({ controls: true, progress: true, center: true, hash: true, transition: 'fade' });
 
         const fsBtn = document.getElementById('fsBtn');
@@ -488,7 +521,6 @@
         document.addEventListener('fullscreenchange', () => { fsBtn.style.display = document.fullscreenElement ? 'none' : 'block'; });
         document.addEventListener('keydown', (e) => { if (e.key.toLowerCase() === 'f') { toggleFullScreen(); } });
 
-        // BLURRY GAME LOGIC
         function runGame(num, imgId, ansId) {
             let btn = document.getElementById('btn' + num);
             let disp = document.getElementById('timer' + num);
@@ -499,19 +531,23 @@
             let interval = setInterval(() => {
                 time--; disp.innerText = time;
                 if (time <= 0) {
-                    clearInterval(interval); disp.innerText = "TIME'S UP!";
+                    clearInterval(interval); disp.innerText = "TAPOS NA ANG ORAS!";
                     img.classList.add('clear-pic'); ans.style.display = 'block';
                 }
             }, 1000);
         }
 
-        // MODAL LOGIC (PAGPAPALABAS NG LARAWAN)
+        // =====================================
+        // UPDATED MODAL LOGIC (KASAMA NA ANG DESCRIPTION)
+        // =====================================
         let modal = document.getElementById("imageModal");
         let modalImg = document.getElementById("modalImgSrc");
+        let modalDesc = document.getElementById("modalDescription");
 
-        function openModal(imageSource) {
+        function openModal(imageSource, descriptionText) {
             modal.style.display = "flex";
             modalImg.src = imageSource;
+            modalDesc.innerHTML = descriptionText; 
         }
 
         function closeModal() {
